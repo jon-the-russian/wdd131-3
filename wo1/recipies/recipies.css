@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 70px;
+}
+
+h1, h2 {
+    font-family: "Amatic SC", cursive;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin: 0 10px;
+}
+
+.search {
+    display: flex;
+    width: 80%;
+    max-width: 800px;
+    border: 2px solid;
+    border-radius: 7px;
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: none;
+}
+
+.search button {
+    width: 40px;
+    background: white;
+    border: none;
+    border-left: 1px solid;
+}
+
+.search img {
+    width: 25px;
+}
+
+header::after {
+    content: "";
+    width: 80%;
+    max-width: 800px;
+    border-bottom: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.recipe {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 800px;
+    border: 2px solid;
+    border-radius: 7px;
+    padding: 10px;
+}
+
+.recipe-image {
+    width: 100%;
+}
+
+.recipe-content {
+    padding: 5px 0;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #999;
+    background: #eee;
+    padding: 3px 5px;
+}
+
+h2 {
+    color: #5294d8;
+    font-size: 2rem;
+    margin: 15px 0 5px;
+}
+
+.rating {
+    color: #f4c542;
+}
+
+.description {
+    display: none;
+    font-size: 0.9rem;
+}
+
+footer {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 80%;
+    max-width: 800px;
+    margin: 15px auto;
+    gap: 15px;
+}
+
+footer a {
+    font-size: 0.8rem;
+}
+
+.social {
+    display: flex;
+    gap: 5px;
+}
+
+.social img {
+    width: 25px;
+}
+
+@media screen and (min-width: 700px) {
+    header {
+        padding-top: 30px;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    .recipe {
+        flex-direction: row;
+    }
+
+    .recipe-image {
+        width: 50%;
+        object-fit: cover;
+    }
+
+    .recipe-content {
+        width: 50%;
+        padding: 0 15px;
+    }
+
+    .description {
+        display: block;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
